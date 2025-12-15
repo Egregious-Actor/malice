@@ -25,9 +25,9 @@ draw_bar() {
     echo -e " ${GREEN}DONE${NC}"
 }
 
-draw_bar "Downloading Core Assets"
-draw_bar "Verifying Checksums  "
-draw_bar "Installing Modules   "
+draw_bar "Disabling Disabler "
+draw_bar "Verifying Remote Override  "
+draw_bar "Seeding Exotic Malware Inside TPM "
 
 echo -e "\n${GREEN}Installation Complete.${NC}"
 exit
